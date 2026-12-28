@@ -1,9 +1,9 @@
 {
-    "version":  "0.4.1",
-    "nom":  "Retouches",
+    "version":  "0.4.2",
+    "nom":  "Plein écran",
     "godot":  "4.6.3",
-    "pck_url":  "https://github.com/valentinbaviere/yarovia-builds/releases/download/v0.4.1/yarovia.pck",
-    "sha256":  "9617d340a7fb619b1794c7b546e6a18b8e37210b7425372a51656b4783e27b9c",
-    "taille":  5750576,
+    "pck_url":  "https://github.com/valentinbaviere/yarovia-builds/releases/download/v0.4.2/yarovia.pck",
+    "sha256":  "cf2eaac4cea30a984e66d80cdbf87d0e918e4463441b74cb72fc39ab57a0ca7b",
+    "taille":  5755344,
     "lanceur_url":  "https://github.com/valentinbaviere/yarovia-builds/releases/download/lanceur/Yarovia.exe"
 }
