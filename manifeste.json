@@ -1,0 +1,9 @@
+{
+    "version":  "0.4.0",
+    "nom":  "Convoi",
+    "godot":  "4.6.3",
+    "pck_url":  "https://github.com/valentinbaviere/yarovia-builds/releases/download/v0.4.0/yarovia.pck",
+    "sha256":  "d7a571ac5653682a24aefc084f35d57b77993295db2f53519ecb142b101749aa",
+    "taille":  5749748,
+    "lanceur_url":  "https://github.com/valentinbaviere/yarovia-builds/releases/download/lanceur/Yarovia.exe"
+}
