@@ -1,9 +1,9 @@
 {
-    "version":  "0.4.0",
-    "nom":  "Convoi",
+    "version":  "0.4.1",
+    "nom":  "Retouches",
     "godot":  "4.6.3",
-    "pck_url":  "https://github.com/valentinbaviere/yarovia-builds/releases/download/v0.4.0/yarovia.pck",
-    "sha256":  "d7a571ac5653682a24aefc084f35d57b77993295db2f53519ecb142b101749aa",
-    "taille":  5749748,
+    "pck_url":  "https://github.com/valentinbaviere/yarovia-builds/releases/download/v0.4.1/yarovia.pck",
+    "sha256":  "9617d340a7fb619b1794c7b546e6a18b8e37210b7425372a51656b4783e27b9c",
+    "taille":  5750576,
     "lanceur_url":  "https://github.com/valentinbaviere/yarovia-builds/releases/download/lanceur/Yarovia.exe"
 }
